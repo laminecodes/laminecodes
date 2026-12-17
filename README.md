@@ -11,10 +11,11 @@ Data Science student at **The George Washington University** (B.S. Data Science,
 | Project | What it does | Tools |
 |---|---|---|
 | [NBA Shot Prediction](https://github.com/laminecodes/nba-shot-prediction) | Predicts whether an NBA shot is made from in-game context; compares three classification models | Python, pandas, scikit-learn |
+| [Food Truck Network Database](https://github.com/laminecodes/food-truck-database) | 3NF relational database for a pop-up food truck network, with joins, nested subqueries, and a sales performance view | SQL, MySQL |
 
 ## Tools
 
-Python · SQL · R · Excel (VBA, Power Query) · Power BI · Tableau · MySQL · Jupyter · Git
+Python · SQL · R · Excel (VBA) · Power BI · Tableau · MySQL · Jupyter · Git
 
 ## Contact
 
