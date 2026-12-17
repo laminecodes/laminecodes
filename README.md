@@ -17,7 +17,7 @@ Data Science student at **The George Washington University** (B.S. Data Science,
 
 ## Tools
 
-Python · SQL · R · Excel (VBA) · Power BI · Tableau · MySQL · Jupyter · Git
+Python · SQL · R · Excel (VBA) · Power BI · Tableau · MySQL · MongoDB · Neo4j · Jupyter · Git · Figma
 
 ## Contact
 
