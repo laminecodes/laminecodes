@@ -1,0 +1,21 @@
+# Hi, I'm Lamine
+
+Data Science student at **The George Washington University** (B.S. Data Science, minor in Information Systems & Technology Management, expected May 2028).
+
+- Previously a **Financial Analyst Intern at New York Life**, where I automated 12+ recurring financial reports with Excel VBA and built a self-service HR chatbot
+- Interested in data analytics, data science, business analysis, and technical program management
+- Looking for **Summer 2027 internships**
+
+## Projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| [NBA Shot Prediction](https://github.com/laminecodes/nba-shot-prediction) | Predicts whether an NBA shot is made from in-game context; compares three classification models | Python, pandas, scikit-learn |
+
+## Tools
+
+Python · SQL · R · Excel (VBA, Power Query) · Power BI · Tableau · MySQL · Jupyter · Git
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/lamine-diaby1) · laminediaaby@gmail.com
